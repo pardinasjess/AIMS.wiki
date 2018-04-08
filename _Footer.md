@@ -1,0 +1,1 @@
+&copy; LP Division 002
